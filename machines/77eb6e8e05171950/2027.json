@@ -1,1 +1,1 @@
-{"format":1,"machine":"77eb6e8e05171950","year":2027,"syncedOn":"2027-01-01","updatedAt":"2027-01-01T00:05:06.069Z","rows":[]}
+{"format":1,"machine":"77eb6e8e05171950","year":2027,"syncedOn":"2027-01-01","updatedAt":"2027-01-01T11:16:06.105Z","rows":[{"date":"2027-01-01","source":"opencode","model":"opencode/deepseek-v4.1-flash-free","input":0,"output":0,"reasoning":0,"cacheRead":0,"cacheWrite":0,"messages":1}]}
